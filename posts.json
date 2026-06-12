@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "titulo": "Mi primer artículo astrologia",
+    "contenido": "Bienvenido a mi blog."
+  },
+  {
+    "id": 2,
+    "titulo": "Los secretos de la carta natal vedica",
+    "contenido": "La carta natal es un mapa simbólico del cielo..."
+}
+]
